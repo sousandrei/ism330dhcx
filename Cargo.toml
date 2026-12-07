@@ -26,5 +26,5 @@ embedded-io = "0.7.1"
 modular-bitfield = "0.13.1"
 
 [dev-dependencies]
-approx = "0.5.1"
+approx = "0.7.0"
 embedded-hal-mock = "0.11"
